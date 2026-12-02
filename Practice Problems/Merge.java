@@ -41,7 +41,7 @@ class Merge{
                        i++;
                     }
 
-                    else{
+          else{
                         arr[k] = R[j];
                         j++;
                     }
@@ -65,11 +65,11 @@ class Merge{
         Merge M = new Merge();
         int [] arr ={38,27,43,3,9,82,10,19};
 
-         System.out.println("Before sorting: "
-                + Arrays.toString(arr));
+     System.out.println("Before sorting: "
+           + Arrays.toString(arr));
         M.sort(arr,0,arr.length-1);
 
-         System.out.println("Before sorting: "
-                + Arrays.toString(arr));
+     System.out.println("Before sorting: "
+          + Arrays.toString(arr));
     }
 }
