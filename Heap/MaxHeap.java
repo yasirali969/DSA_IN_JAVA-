@@ -9,15 +9,16 @@ class MaxHeap{
     }
 
     void InsertElement(int value){
+        // check if Heap is full
         if(size == capacity){
             System.out.println("Heap is Full!");
             return;
         }
-        heap[size] = value;
+        heap[size] = value; // assign new inserted value in the array
         int current = size;
         size++;
 
-        shiftUp(current);
+        shiftUp(current);// shifup 
     }
 
     void shiftUp(int index){
