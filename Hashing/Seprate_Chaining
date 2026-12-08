@@ -1,0 +1,52 @@
+
+import java.util.LinkedList;
+
+class ChainingHashing {
+
+    static int size = 10;
+
+    static LinkedList<Integer>[] table =
+        new LinkedList[size];
+
+    void insert(int key) {
+
+        int index = key % size;
+
+        if (table[index] == null) {
+            table[index] = new LinkedList<>();
+        }
+
+        table[index].add(key);
+
+        System.out.println(key + " inserted at index " + index);
+    }
+
+    void display() {
+
+        for (int i = 0; i < size; i++) {
+
+            System.out.print(i + " : ");
+
+            if (table[i] != null) {
+                for (int value : table[i]) {
+                    System.out.print(value + " -> ");
+                }
+            }
+
+            System.out.println("NULL");
+        }
+    }
+
+    public static void main(String[] args) {
+
+        ChainingHashing h = new ChainingHashing();
+
+        h.insert(15);
+        h.insert(25);
+        h.insert(35);
+        h.insert(12);
+        h.insert(22);
+
+        h.display();
+    }
+}
